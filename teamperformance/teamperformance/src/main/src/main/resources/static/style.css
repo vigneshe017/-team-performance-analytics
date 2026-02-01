@@ -1,0 +1,34 @@
+body {
+    font-family: Arial;
+    background-color: #f4f4f4;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+table {
+    width: 60%;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+.LOW {
+    color: green;
+}
+
+.MEDIUM {
+    color: orange;
+}
+
+.HIGH {
+    color: red;
+}
